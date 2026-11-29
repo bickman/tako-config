@@ -24,9 +24,9 @@
   };
 
   aliases {
-    led-red = &led2;
+    led-red = &led0;
     led-green = &led1;
-    led-blue = &led0;
+    led-blue = &led2;
   };
 
   leds {
